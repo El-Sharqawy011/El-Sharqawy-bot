@@ -1,0 +1,15 @@
+{
+  "name": "el-sharqawy",
+  "version": "2.0.0",
+  "description": "El-Sharqawy - WhatsApp AI Bot مجاني بالعربي",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "@google/generative-ai": "^0.21.0",
+    "express": "^4.19.2",
+    "axios": "^1.7.7",
+    "pino": "^9.3.2",
+    "dotenv": "^16.4.5"
+  }
+}
